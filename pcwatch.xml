@@ -5,6 +5,27 @@
 <link>https://pc.watch.impress.co.jp</link>
 <description>PC Watch</description>
 <item>
+<title>“グラボ”では動かない120B級LLMが動く強み。RTX Sparkノートの実力を徹底検証 ～ローカルAIの常識を変える「Prestige N16 Flip AI+」[Sponsored]</title>
+<link>https://pc.watch.impress.co.jp/docs/topic/special/2163035.html</link>
+<guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/topic/special/2163035.html</guid>
+<pubDate>Fri, 11 Dec 2026 06:30:00 +0900</pubDate>
+<description>PC上でAIを動かすとき、最初に問題になるのは、使いたいモデルと処理に必要なデータがVRAM(ビデオカードのメモリ)に収まるかどうかだ。モデルの重みだけで数十GBあれば、会話履歴や画像生成に使う作業領域まで確保するのは容易ではない。しかし、 MSIの「Prestige N16 Flip AI+ C1XM」なら、128GBのユニファイドメモリを搭載する構成を用意し、そのうち96GBをGPU専用領域に割り当てられる。</description>
+</item>
+<item>
+<title>急ぎのメールに最速で気づくのは？Claude Duet・dots・Museを同条件で検証</title>
+<link>https://pc.watch.impress.co.jp/docs/topic/feature/2163342.html</link>
+<guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/topic/feature/2163342.html</guid>
+<pubDate>Fri, 11 Dec 2026 06:11:00 +0900</pubDate>
+<description>Claude Duet、dots、Museなどの新世代AIエージェントが人気だ。メールや予定に自律的に気づき、ユーザーに提案し、関連資料も作っておいてくれる。AnthropicやMetaが「能動的エージェント(proactive agent)」と呼ぶ通り、 頼まなくても勝手に仕事をしてくれる先回り型のエージェントだ。 聞かれたら答える普段のチャットが受け身だとすれば、こちらは自分から動く能動性の高さが特徴となる。</description>
+</item>
+<item>
+<title>Yogaノートに1万4,527円相当のポイント還元！レノボの冬のボーナスセール開催中 [Sponsored]</title>
+<link>https://pc.watch.impress.co.jp/docs/topic/special/2163526.html</link>
+<guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/topic/special/2163526.html</guid>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0900</pubDate>
+<description>レノボ・ジャパンは、12月24日まで公式ストアにて「冬のボーナスセール」を開催中だ。ポイントが通常の10倍になる対象製品もあり、今なら最大1万4,527円相当のポイントがもらえるチャンスとなっている。</description>
+</item>
+<item>
 <title>「Qwen-SVG」発表。画像・動画・文字に音声まで、1つのコードで生成</title>
 <link>https://pc.watch.impress.co.jp/docs/news/2163822.html</link>
 <guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2163822.html</guid>
