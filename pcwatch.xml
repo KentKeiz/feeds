@@ -5,6 +5,13 @@
 <link>https://pc.watch.impress.co.jp</link>
 <description>PC Watch</description>
 <item>
+<title>「Qwen-SVG」発表。画像・動画・文字に音声まで、1つのコードで生成</title>
+<link>https://pc.watch.impress.co.jp/docs/news/2163822.html</link>
+<guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2163822.html</guid>
+<pubDate>Thu, 10 Dec 2026 20:08:33 +0900</pubDate>
+<description>画像と動画、文字だけでなく、音声までコードで書き出す。AlibabaのAI開発チームQwenは12月10日(日本時間)、静止画・動画・文字・音声の生成を1つのSVGコードに統一するAIモデル「Qwen-SVG」を発表した。生成の結果がピクセルや波形ではなく人が読めるコードになるため、文字や形の一部だけを書き換える編集ができる。ただし、モデルの重みは記事執筆時点では公開されていない。</description>
+</item>
+<item>
 <title>MSI、目の疲労具合をチェックできる120Hz対応24.5型フルHDモニター</title>
 <link>https://pc.watch.impress.co.jp/docs/news/2163635.html</link>
 <guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2163635.html</guid>
