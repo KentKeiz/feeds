@@ -5,6 +5,27 @@
 <link>https://pc.watch.impress.co.jp</link>
 <description>PC Watch</description>
 <item>
+<title>読み上げの違和感がまた減った、漢字正答95%の「Irodori-TTS-v5-Small」</title>
+<link>https://pc.watch.impress.co.jp/docs/news/2163601.html</link>
+<guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2163601.html</guid>
+<pubDate>Thu, 10 Dec 2026 14:49:58 +0900</pubDate>
+<description>読み上げ精度をさらに高めた日本語特化の音声生成モデルの新バージョン「Irodori-TTS-v5-Small」が公開された。MITライセンスの下、Hugging Faceでオープンウェイト(モデルの重み)となっており、誰でも入手できる。ただし、なりすましやディープフェイクへの悪用禁止などの倫理的制限が追加で設けられている。</description>
+</item>
+<item>
+<title>繰り返し編集対応の画像生成AI「Ideogram 4.6」の重み公開。24GBのGPUで動作</title>
+<link>https://pc.watch.impress.co.jp/docs/news/2163564.html</link>
+<guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2163564.html</guid>
+<pubDate>Thu, 10 Dec 2026 14:34:45 +0900</pubDate>
+<description>手元のPCで動作する画像生成AIの選択肢がまた1つ増えた。Ideogramは12月9日(カナダ時間)、画像生成AI「Ideogram 4.6」のオープンウェイト(モデルの重み)版「Ideogram 4.6 dev」をHugging Faceで公開した。ライセンスは独自の非商用向けのもの。モデルカードによると、非商用目的のほか、本人と関連会社を合わせた直近12カ月の総売上高が100万ドル(約1億6,080万円、1ドル=160.8円換算)未満であれば商用利用も認められる。</description>
+</item>
+<item>
+<title>Google AI Ultra利用者は他社製エージェントでGemini 4を試験利用可能に</title>
+<link>https://pc.watch.impress.co.jp/docs/news/2163533.html</link>
+<guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2163533.html</guid>
+<pubDate>Thu, 10 Dec 2026 12:56:24 +0900</pubDate>
+<description>Google AI Ultraを契約していれば、「Google Antigravity」以外のコーディングエージェントでもGemini 4を利用できるようになる。米Googleは12月9日(米国時間)、個人向けプラン「Google AI Ultra」の契約者を対象としたパイロットプログラムを開始した。サードパーティ製のコーディングエージェントからGeminiモデルを利用できる。期間は2027年1月9日までの約30日間で、Googleからの追加料金はかからない。</description>
+</item>
+<item>
 <title>【本日みつけたお買い得品】ヒロアカコラボの日清どん兵衛と焼そばU.F.O.×10個セットが1,149円引き</title>
 <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2163492.html</link>
 <guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/todays_sales/2163492.html</guid>
