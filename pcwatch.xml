@@ -5,6 +5,27 @@
 <link>https://pc.watch.impress.co.jp</link>
 <description>PC Watch</description>
 <item>
+<title>Qwen4で賢くなった判断AI「Clef 2」。Jev互換・無償のまま精度急伸</title>
+<link>https://pc.watch.impress.co.jp/docs/news/2164299.html</link>
+<guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2164299.html</guid>
+<pubDate>Sat, 12 Dec 2026 11:54:03 +0900</pubDate>
+<description>「Qwen4」を採用し、文章を書かないAIが大幅に賢くなった。Cloudflareは12月11日(現地時間)、文章を生成せず判断だけを確率で回答する「意思決定モデル」の第2世代「Clef 2」を公開した。Qwen4はAlibabaの新世代AIモデルで、その採用により、幅広い知識を問う難問ベンチマーク「MMLU-Pro」は初代Clefの66.0から91.0へ急伸した。オープンウェイト(モデルの重み)としてHugging Faceで公開され、改変・再配布・商用利用を広く認める「Apache 2.0」ライセンスで誰でも無償利用できる。</description>
+</item>
+<item>
+<title>【今すぐ読みたい！人気記事】WindowsマシンにUbuntuを入れた！使い方さっぱり分かんない！なんて人のためのUbuntu入門 - PC Watch</title>
+<link>https://pc.watch.impress.co.jp/docs/topic/readitnow/2164301.html</link>
+<guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/topic/readitnow/2164301.html</guid>
+<pubDate>Sat, 12 Dec 2026 11:37:21 +0900</pubDate>
+<description>以前の特集「Windows 10のサポート終了まであと1年を切った！これを機にUbuntuへの乗り換えも検討しませんか？」において、Windows 10がサポート終了を迎えるにあたって、ものは試しにUbuntuを入れてみてはいかが？と紹介した。その場では分量の都合上「なぜUbuntuなのか」という点だけを紹介したが、実際に使ってみると「これUbuntuだとどうするの？」なんて疑問が湧いてくるだろう。そこで今回は、Ubuntuをインストールしてしまった勇気ある読者に向けて、Ubuntuの基本を紹介しよう。</description>
+</item>
+<item>
+<title>【今すぐ読みたい！人気記事】若者は知らないかもしれない、おじさんおすすめのフリーソフト - PC Watch</title>
+<link>https://pc.watch.impress.co.jp/docs/topic/readitnow/2164300.html</link>
+<guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/topic/readitnow/2164300.html</guid>
+<pubDate>Sat, 12 Dec 2026 11:36:04 +0900</pubDate>
+<description>文章を書く、グラフを作る、出来上がったファイルを送る。オフィスワーカーの多くが、そうした作業を日々PCで行なっている。だがWindowsのシステムのみですべてが完結するわけではない。そう、そこには必ずソフト(アプリ)が存在する。</description>
+</item>
+<item>
 <title>Opus 5.5とGemini 4 Neon超え「GPT-6.3 Astra」登場</title>
 <link>https://pc.watch.impress.co.jp/docs/news/2164296.html</link>
 <guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2164296.html</guid>
