@@ -5,6 +5,27 @@
 <link>https://www.techno-edge.net/</link>
 <description>テクノエッジ TechnoEdge</description>
 <item>
+<title>JPRSのサーバー証明書が11月5日以前の発行分が12月19日に失効、セコムの発行システムに不備　国内で約14万の証明書に入れ替えが必要</title>
+<link>https://www.techno-edge.net/article/2026/12/14/5997.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/14/5997.html</guid>
+<pubDate>Mon, 14 Dec 2026 12:24:47 +0900</pubDate>
+<description>JPRSは、11月5日23時より前に発行したサーバー証明書を12月19日にすべて失効させると発表しました。発行システムを運用するセコムトラストシステムズの乱数生成に不備があり、同社の他の認証局を含め約14万の証明書が対象です。</description>
+</item>
+<item>
+<title>UEFIから起動する「LLM専用OS」がRTX 3090を直接制御、35B級モデルを動かす</title>
+<link>https://www.techno-edge.net/article/2026/12/14/5996.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/14/5996.html</guid>
+<pubDate>Mon, 14 Dec 2026 12:03:48 +0900</pubDate>
+<description>アセンブリ言語で書いたLLM実行環境「llm.asm」が、OSもCUDAも使わずRTX 3090を直接起動し、Qwen4-35B-A3Bを毎秒約150トークンで動かす機能を備えました。数値は開発者の計測で、対象は特定のGPUに限ります。</description>
+</item>
+<item>
+<title>「Amazonファミリー」が日本で開始、プライム特典を同居家族1人と無料で共有できる　Prime Videoや写真保存も対象</title>
+<link>https://www.techno-edge.net/article/2026/12/14/5995.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/14/5995.html</guid>
+<pubDate>Mon, 14 Dec 2026 11:41:48 +0900</pubDate>
+<description>Amazonが、プライム特典を同居する成人の家族1人と追加料金なしで共有できる「Amazonファミリー」を日本で開始しました。配送特典に加えてPrime Videoなども対象ですが、共通の支払い方法の登録が必要です。</description>
+</item>
+<item>
 <title>FANZAが成人向けAI画像の生成・投稿サービス「FANZAスタジオ」を提供開始、生成ごとに課金し公開前に審査</title>
 <link>https://www.techno-edge.net/article/2026/12/14/5991.html</link>
 <guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/14/5991.html</guid>
