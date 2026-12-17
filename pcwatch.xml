@@ -5,6 +5,20 @@
 <link>https://pc.watch.impress.co.jp</link>
 <description>PC Watch</description>
 <item>
+<title>Windows 11、リカバリ時のデータ消去機能を強化。廃棄時などの安全性向上</title>
+<link>https://pc.watch.impress.co.jp/docs/news/2165652.html</link>
+<guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2165652.html</guid>
+<pubDate>Thu, 17 Dec 2026 14:14:20 +0900</pubDate>
+<description>Windows 11に新たに加わったリカバリオプション「クラウドリビルド」では、ディスク内のデータをより安全に削除できる。Microsoftは12月14日、Windowsにおけるデータのサニタイズ機能の強化について説明した。</description>
+</item>
+<item>
+<title>DeNA、日本語TTS「Irodori-TTS」の蒸留モデルを公開。最大7.4倍高速化</title>
+<link>https://pc.watch.impress.co.jp/docs/news/2165629.html</link>
+<guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2165629.html</guid>
+<pubDate>Thu, 17 Dec 2026 13:33:20 +0900</pubDate>
+<description>DeNAは12月16日、Aratako氏が公開しているオープンウェイト(モデルの重み)の日本語音声合成モデル「Irodori-TTS」を蒸留し、生成を高速にしたモデルをHugging Faceで公開した。ライセンスは元モデルと同じMITライセンス。Hugging Face Spacesではデモも公開しており、声のクローンや、テキストによる声の指定を試せる。</description>
+</item>
+<item>
 <title>外付けSSDを最大60.1%値下げ、バッファローが価格改定</title>
 <link>https://pc.watch.impress.co.jp/docs/news/2165608.html</link>
 <guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2165608.html</guid>
