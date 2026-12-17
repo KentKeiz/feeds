@@ -5,6 +5,27 @@
 <link>https://pc.watch.impress.co.jp</link>
 <description>PC Watch</description>
 <item>
+<title>Googleの防御AI「Gemini Titanium」。ゼロデイ100件超を発見</title>
+<link>https://pc.watch.impress.co.jp/docs/news/2165597.html</link>
+<guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2165597.html</guid>
+<pubDate>Thu, 17 Dec 2026 12:31:52 +0900</pubDate>
+<description>脆弱性の発見から修正パッチの作成までを担う、Googleのサイバー防御特化型AIモデル「Gemini Titanium」が登場した。提供先は「Fairwind Program」に新設した枠「Fairwind Beacon」で、対象は重要インフラ事業者や政府機関など、審査を通過した組織に限られる。価格は100万トークンあたり入力6ドル(約972円、1ドル=約162円換算)、出力30ドル(約4,860円)。</description>
+</item>
+<item>
+<title>Meta、最大30秒の動画を生成できる「Muse Video 2」。画像生成モデルも</title>
+<link>https://pc.watch.impress.co.jp/docs/news/2165589.html</link>
+<guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2165589.html</guid>
+<pubDate>Thu, 17 Dec 2026 12:24:21 +0900</pubDate>
+<description>Museでも使える新たな動画/画像生成AIモデルが登場した。Metaは12月17日、動画生成AI「Muse Video 2」および画像生成AI「Muse Image 2」を発表した。Museのほか、Muse Code、Meta Model APIを通じて順次提供が始まっている。どちらのモデルも従来から性能を改善しており、より長い生成やマルチターンでの生成/編集に対応した。</description>
+</item>
+<item>
+<title>PHP、深刻度「緊急」含む脆弱性修正を今夜23時に公開へ</title>
+<link>https://pc.watch.impress.co.jp/docs/news/2165561.html</link>
+<guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2165561.html</guid>
+<pubDate>Thu, 17 Dec 2026 11:47:43 +0900</pubDate>
+<description>Webサイトで広く使われている「PHP」で、再び深刻度「Critical(緊急)」の脆弱性が修正される。PHPのセキュリティチームは、サポート対象のすべてのバージョンに影響する脆弱性を修正するセキュリティリリースを、日本時間12月17日23時から23時30分にかけて公開すると予告した。</description>
+</item>
+<item>
 <title>【本日みつけたお買い得品】Thunderbolt 5ケーブルが15%オフに！240W/80Gbps対応</title>
 <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2165504.html</link>
 <guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/todays_sales/2165504.html</guid>
