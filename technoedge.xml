@@ -5,6 +5,48 @@
 <link>https://www.techno-edge.net/</link>
 <description>テクノエッジ TechnoEdge</description>
 <item>
+<title>Claudeのアカウントで外部アプリにログイン、Anthropicが「Sign in with Claude」をベータ公開、Zapierなど22社のプラグインが対応</title>
+<link>https://www.techno-edge.net/article/2026/12/17/6052.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/17/6052.html</guid>
+<pubDate>Thu, 17 Dec 2026 17:41:27 +0900</pubDate>
+<description>AnthropicがClaudeのアカウントで外部のアプリやプラグインに登録・ログインできる「Sign in with Claude」をベータ版で公開しました。AirtableやZapierなど22社のプラグインが対応し、開発者はClaude Consoleで自社サービスに組み込めます。アプリ側にはチャットやファイルを渡さず、Claudeの利用枠も使いません。</description>
+</item>
+<item>
+<title>Meta、音声付き動画を最大30秒生成する「Muse Video 2」発表、複数の場面をつないだ長編にも対応　画像の「Muse Image 2」とともにInstagramやAPIで提供</title>
+<link>https://www.techno-edge.net/article/2026/12/17/6051.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/17/6051.html</guid>
+<pubDate>Thu, 17 Dec 2026 17:28:05 +0900</pubDate>
+<description>Metaは、動画生成モデル「Muse Video 2」と画像生成モデル「Muse Image 2」を発表しました。最大30秒の音声付き動画を生成でき、複数の場面をつないだ長い作品も作れます。AIエージェント「Muse」のほか、InstagramやWhatsAppなどのアプリと開発者向けAPIでも使えます。</description>
+</item>
+<item>
+<title>Meta、InstagramとFacebookの10代に1日2時間の上限、深夜0時から6時は利用不可に　まず15分ごとの休憩通知から米国で開始</title>
+<link>https://www.techno-edge.net/article/2026/12/17/6050.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/17/6050.html</guid>
+<pubDate>Thu, 17 Dec 2026 17:14:03 +0900</pubDate>
+<description>MetaがInstagramとFacebookで米国の10代向け保護を強化しました。15分ごとに休憩を促す通知と、時系列フィードの指定を始め、2月には1日2時間の利用上限、深夜の利用ブロック、授業時間中の通知停止を追加します。TikTokとYouTubeにも同じ基準を採用するよう求めています。</description>
+</item>
+<item>
+<title>デジタル庁「AI駆動開発実践ガイドブック」、確定したテストはAIに触らせない　Claude Codeの権限設定例まで収録</title>
+<link>https://www.techno-edge.net/article/2026/12/17/6049.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/17/6049.html</guid>
+<pubDate>Thu, 17 Dec 2026 16:14:18 +0900</pubDate>
+<description>デジタル庁は、AIコーディングエージェントで政府システムを開発する際の指針「AI駆動開発実践ガイドブック」を公表しました。Claude Codeの設定例まで載せた実務書で、個人アカウントの生成AIの業務利用を禁じ、確定したテストをAIに書き換えさせないなど、人が最終判断を担う仕組みを具体的に定めています。</description>
+</item>
+<item>
+<title>LINEのAIを無料版の3倍使える「Agent i+ プラン」、月額480円で開始　LYPプレミアム非会員も単独で加入可能</title>
+<link>https://www.techno-edge.net/article/2026/12/17/6048.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/17/6048.html</guid>
+<pubDate>Thu, 17 Dec 2026 15:39:56 +0900</pubDate>
+<description>LINEヤフーは、AIエージェント「Agent i」を無料版の3倍使える月額480円の「Agent i+ プラン」を開始しました。LYPプレミアム非会員でも単独で加入でき、あわせて機能ごとの上限をやめて全体の使用量で管理する方式を導入します。</description>
+</item>
+<item>
+<title>アドビ、PhotoshopとLightroomに「生成AIを一括オフ」する設定　生成塗りつぶしなどをまとめて無効化、1月にIllustratorとInDesignへ拡大</title>
+<link>https://www.techno-edge.net/article/2026/12/17/6047.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/17/6047.html</guid>
+<pubDate>Thu, 17 Dec 2026 15:19:44 +0900</pubDate>
+<description>アドビはPhotoshopとLightroomに、生成AI機能をまとめて無効にする設定を追加しました。無効にしても「被写体を選択」など生成AIを使わない機能は引き続き利用でき、1月以降は他のCreative Cloud製品にも順次拡大します。</description>
+</item>
+<item>
 <title>VITUREとサイバーパンク：エッジランナーズ2コラボのXRグラス予約開始　内蔵6DoF特別仕様のLuma Cyber Ultraコレクターズエディション</title>
 <link>https://www.techno-edge.net/article/2026/12/17/6046.html</link>
 <guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/17/6046.html</guid>
