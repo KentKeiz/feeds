@@ -5,6 +5,27 @@
 <link>https://www.techno-edge.net/</link>
 <description>テクノエッジ TechnoEdge</description>
 <item>
+<title>OpenAIが映像も同時に処理する音声モデル「GPT-Live-1.2」発表、カメラ映像と画面共有の全二重ビデオに対応</title>
+<link>https://www.techno-edge.net/article/2026/12/21/6075.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/21/6075.html</guid>
+<pubDate>Mon, 21 Dec 2026 09:35:08 +0900</pubDate>
+<description>OpenAIは、音声の入出力と映像の入力を同時に処理する音声モデル「GPT-Live-1.2」を発表しました。ChatGPTの音声会話でカメラ映像やスマートフォンの画面を共有でき、有料プランの標準モデルになります。APIでも提供します。</description>
+</item>
+<item>
+<title>MetaがGPU 1基で動くオープンウェイトAI「Muse Glimmer 1.5」公開、メモリー32GBで100万トークンの文脈に対応</title>
+<link>https://www.techno-edge.net/article/2026/12/21/6074.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/21/6074.html</guid>
+<pubDate>Mon, 21 Dec 2026 09:07:16 +0900</pubDate>
+<description>Metaは300億パラメータのオープンウェイトモデル「Muse Glimmer 1.5」をApache 2.0で公開しました。メモリー32GBのMacやGPU 1基のPCで動作し、同規模のモデルを各種指標で上回るとしています。</description>
+</item>
+<item>
+<title>Anthropic、“AIがコードを書く時代”に向けたRust風新言語「Rattle」公開。プログラムの正しさを実行ファイルのバイト列まで数学的に証明（生成AIクローズアップ）</title>
+<link>https://www.techno-edge.net/article/2026/12/21/6073.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/21/6073.html</guid>
+<pubDate>Mon, 21 Dec 2026 08:55:35 +0900</pubDate>
+<description>今回は、Anthropicがリサーチプレビューとして公開した、Rustに似た依存型付きプログラミング言語「Rattle」を取り上げます。コードは原則としてApache License 2.0で提供されています。</description>
+</item>
+<item>
 <title>12月22日20時開催。WindowsにやってきたDGX Spark、「RTX Spark」とは何者か。西川善司のテクノエッジワークショップ開催</title>
 <link>https://www.techno-edge.net/article/2026/12/20/6071.html</link>
 <guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/20/6071.html</guid>
