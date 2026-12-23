@@ -5,6 +5,48 @@
 <link>https://www.techno-edge.net/</link>
 <description>テクノエッジ TechnoEdge</description>
 <item>
+<title>米議会が半導体輸出規制法案を可決、同盟国の製造装置にも対中規制を要求　日本向けAIチップにも所在確認の義務</title>
+<link>https://www.techno-edge.net/article/2026/12/23/6116.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/23/6116.html</guid>
+<pubDate>Wed, 23 Dec 2026 09:14:54 +0900</pubDate>
+<description>米議会は、先端AIチップと半導体製造装置の対中輸出規制を強化する法案を可決し、大統領に送付しました。同盟国に製造装置の同等の規制を求め、米国外に輸出するAIチップには所在を確かめる仕組みを義務づけます。</description>
+</item>
+<item>
+<title>AIエージェントの操作を実行前に止める見張り役、Google DeepMindが初期評価を公表　判断の大半はコード、AIは必要な場面だけ</title>
+<link>https://www.techno-edge.net/article/2026/12/23/6115.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/23/6115.html</guid>
+<pubDate>Wed, 23 Dec 2026 09:10:59 +0900</pubDate>
+<description>Google DeepMindは、AIエージェントの操作を実行前に点検する仕組みの初期評価を公表しました。判断の大半をコードで行い、AIは必要な場面だけ使います。AIだけの監視に比べ、攻撃の成功は4分の1でした。</description>
+</item>
+<item>
+<title>AIに「どこを攻めるか」から考えさせる自動侵入テスト、AWSが構成を刷新　同じモデルで検出率は54％から70％に</title>
+<link>https://www.techno-edge.net/article/2026/12/23/6114.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/23/6114.html</guid>
+<pubDate>Wed, 23 Dec 2026 09:09:03 +0900</pubDate>
+<description>AWSは自動侵入テストのサービスで、AIの分業の仕方を変更しました。脆弱性の種類別の手順書をやめ、AIがアプリごとに攻撃の仮説を立てます。同じモデルで検出率は54％から70％に向上しました。</description>
+</item>
+<item>
+<title>LM StudioのAIエージェント「Bionic」にiPhone・iPad版、自宅のMacやPCで動くエージェントを外出先から操作</title>
+<link>https://www.techno-edge.net/article/2026/12/23/6113.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/23/6113.html</guid>
+<pubDate>Wed, 23 Dec 2026 09:08:09 +0900</pubDate>
+<description>LM StudioはAIエージェントアプリ「Bionic」のiPhone・iPad版を公開しました。自分のMacやPCで動くエージェントを外出先から操作でき、通信は端末間で暗号化します。</description>
+</item>
+<item>
+<title>SpaceXのStarship、船体も発射場でキャッチし軌道ロケット初の完全回収　宇宙に約22時間滞在して帰還</title>
+<link>https://www.techno-edge.net/article/2026/12/23/6112.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/23/6112.html</guid>
+<pubDate>Wed, 23 Dec 2026 09:06:09 +0900</pubDate>
+<description>SpaceXはStarshipの16回目の飛行試験で、ブースターに続き船体も発射場のアームでキャッチしました。軌道ロケットの全体を回収したのは初めてです。</description>
+</item>
+<item>
+<title>ユナイテッドアローズに不正アクセス、約542万人分の個人情報が漏えい　カード番号の一部や購入履歴も</title>
+<link>https://www.techno-edge.net/article/2026/12/23/6111.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/23/6111.html</guid>
+<pubDate>Wed, 23 Dec 2026 09:02:48 +0900</pubDate>
+<description>ユナイテッドアローズは、オンラインストアの管理・分析システムへの不正アクセスで約542万人分の個人情報が漏えいしたと発表しました。カード番号の一部や購入履歴を含み、不正利用は確認していません。</description>
+</item>
+<item>
 <title>映画『ゼルダの伝説』初の予告編公開。サム・ニールら新キャスト、2027年4月29日劇場公開予定</title>
 <link>https://www.techno-edge.net/article/2026/12/23/6110.html</link>
 <guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/23/6110.html</guid>
