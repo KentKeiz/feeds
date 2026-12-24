@@ -5,6 +5,41 @@
 <link>https://www.techno-edge.net/</link>
 <description>テクノエッジ TechnoEdge</description>
 <item>
+<title>SpaceX、ウクライナでのStarlink速度制限を認める　「ドローン利用は契約外」、上限は時速80マイル、ロシア占領地域では継続</title>
+<link>https://www.techno-edge.net/article/2026/12/24/6137.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/24/6137.html</guid>
+<pubDate>Thu, 24 Dec 2026 09:47:11 +0900</pubDate>
+<description>SpaceXが、ウクライナでStarlinkの通信に速度の上限を設けたことを認める声明を出しました。米空軍との契約が陸上と海上に限られ、ドローンでの利用が契約外だったと説明しています。米政府専用の衛星網は数週間以内にウクライナで全面稼働する見通しです。</description>
+</item>
+<item>
+<title>「お名前.com」でまた不正アクセス、共用サーバーSDプランとお名前メールの認証情報が流出のおそれ　FTPやWebメールは停止中</title>
+<link>https://www.techno-edge.net/article/2026/12/24/6136.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/24/6136.html</guid>
+<pubDate>Thu, 24 Dec 2026 09:46:37 +0900</pubDate>
+<description>GMOインターネットグループのドメイン登録サービス「お名前.com」が、共用サーバーSDプランとお名前メールなどで不正アクセスを確認したと公表しました。管理者・FTP・メールの認証情報を第三者が取得したおそれがあり、対象のアカウントを無効化しています。</description>
+</item>
+<item>
+<title>文章を書かずに「判断」だけ返すAIモデル、レースゲームを自分で操作し4位から1位に　VRAM 6GB強で動く軽量版も、Apache 2.0で公開</title>
+<link>https://www.techno-edge.net/article/2026/12/24/6135.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/24/6135.html</guid>
+<pubDate>Thu, 24 Dec 2026 09:46:15 +0900</pubDate>
+<description>文章を生成せず、選択肢の確率や物体の位置を1回の推論で返すAIモデル「SenseNova-Decision-4B」が、Apache 2.0ライセンスで公開されました。レースゲームを自分で操作するデモがあり、VRAM 6GB強で動く軽量版も用意します。</description>
+</item>
+<item>
+<title>GeminiがSMSやRCSの履歴を検索・要約、「ドアの暗証番号は？」に回答　Android向けベータ版を米国で提供</title>
+<link>https://www.techno-edge.net/article/2026/12/24/6134.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/24/6134.html</guid>
+<pubDate>Thu, 24 Dec 2026 09:45:22 +0900</pubDate>
+<description>GoogleのGeminiアプリが、Androidの「Google メッセージ」の履歴を検索・要約できるようになりました。従来は送信だけでした。米国・英語・Android 17以上のベータ版で、日本では利用できません。</description>
+</item>
+<item>
+<title>CES 2027で「あなたを理解するAIテレビ」をサムスンが予告、スマートテレビの歩みを年表で公開</title>
+<link>https://www.techno-edge.net/article/2026/12/24/6133.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/24/6133.html</guid>
+<pubDate>Thu, 24 Dec 2026 09:44:49 +0900</pubDate>
+<description>サムスン電子が、CES 2027に合わせた発表会「The First Look 2027」でテレビの新しい方針を発表すると予告しました。掲げた言葉は「画面の先へ、あなたを理解するテレビ」で、スマートテレビの歩みをまとめた年表も公開しました。</description>
+</item>
+<item>
 <title>Loop Transformer構造の大規模AIモデル「GLM-5.4」、Z.aiがウェイトを公開　754Bパラメータ、自社サーバーでの運用に対応</title>
 <link>https://www.techno-edge.net/article/2026/12/24/6132.html</link>
 <guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/24/6132.html</guid>
