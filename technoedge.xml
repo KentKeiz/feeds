@@ -5,6 +5,13 @@
 <link>https://www.techno-edge.net/</link>
 <description>テクノエッジ TechnoEdge</description>
 <item>
+<title>DRM解除なしでKindle原書をリアルタイム翻訳。Macアプリ「SkyOne」とローカルLLMで作る読書環境（CloseBox）</title>
+<link>https://www.techno-edge.net/article/2026/12/25/6165.html</link>
+<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/25/6165.html</guid>
+<pubDate>Fri, 25 Dec 2026 13:23:58 +0900</pubDate>
+<description>DRM解除やテキスト抽出をせず、画面上の電子書籍をリアルタイム翻訳して読む仕組みを自作した記事。Macアプリ「SkyOne」がAppleのVisionでOCRし、Tailscale経由のローカルLLM（Gemma 4 26B）で訳文を生成、透明な窓で元の位置に重ねる。音声でのページめくりやChrome拡張にも対応し、二段組みや改ページ跨ぎ、訳文ログ保存まで実装。癖の少ない訳で原書を快適に読めるようにした。</description>
+</item>
+<item>
 <title>512GBモデルのiPhone 17eがMNPで実質47円、au Online Shopで　端末の返却が条件、1月11日まで</title>
 <link>https://www.techno-edge.net/article/2026/12/25/6164.html</link>
 <guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/25/6164.html</guid>
